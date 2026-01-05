@@ -1,4 +1,19 @@
 {
   "name": "StickerSmash",
-  "slug": "StickerSmash"
+  "slug": "StickerSmash",
+  "ios": {
+    "bundleIdentifier": "com.example.test",
+    "infoPlist": {
+      "ITSAppUsesNonExemptEncryption": false
+    }
+  },
+  "extra": {
+    "eas": {
+      "projectId": "b1bfa8dd-9c32-4b72-8838-2b0a7afb9c66"
+    }
+  },
+  "expo": {
+    "plugins": ["expo-router"],
+    "scheme": "StickerSmash"
+  }
 }
